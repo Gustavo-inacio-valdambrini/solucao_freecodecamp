@@ -1,13 +1,71 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>solucao_freecodecamp</title>
-  </head>
-  <body>
-    <div id="app"></div>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentacao Tecnica - JavaScript</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
     <script type="module" src="/src/main.js"></script>
-  </body>
+</head>
+<body>
+    <nav id="navbar">
+        <header>JS Documentacao</header>
+        <a class="nav-link" href="#Introducao">Introducao</a>
+        <a class="nav-link" href="#Variaveis_e_Constantes">Variaveis e Constantes</a>
+        <a class="nav-link" href="#Funcoes_Basicas">Funcoes Basicas</a>
+        <a class="nav-link" href="#Estruturas_Condicionais">Estruturas Condicionais</a>
+        <a class="nav-link" href="#Escopo_de_Codigo">Escopo de Codigo</a>
+    </nav>
+
+    <main id="main-doc">
+        
+        <section class="main-section" id="Introducao">
+            <header>Introducao</header>
+            <p>O JavaScript é uma linguagem de programação leve, interpretada e baseada em objetos, amplamente conhecida como a linguagem de script para páginas web.</p>
+            <p>Ela permite a criação de conteúdo dinâmico, controle de mídias, animações e muito mais. Combinada com HTML e CSS, forma a tríade fundamental do desenvolvimento web moderno.</p>
+            <code>console.log("Olá, Mundo!");</code>
+        </section>
+
+        <section class="main-section" id="Variaveis_e_Constantes">
+            <header>Variaveis e Constantes</header>
+            <p>No JavaScript, você utiliza variáveis para armazenar dados que podem ser modificados ao longo da execução do programa.</p>
+            <p>Existem três formas principais de declarar identificadores em JavaScript, cada uma com suas próprias regras de escopo e reatribuição:</p>
+            <ul>
+                <li><strong>var:</strong> Declara uma variável com escopo de função (legado).</li>
+                <li><strong>let:</strong> Declara uma variável com escopo de bloco, permitindo reatribuição.</li>
+                <li><strong>const:</strong> Declara uma constante de escopo de bloco, cujo valor não pode ser reaproveitado.</li>
+            </ul>
+            <code>let idade = 29;</code>
+            <code>const nome = "Gustavo";</code>
+        </section>
+
+        <section class="main-section" id="Funcoes_Basicas">
+            <header>Funcoes Basicas</header>
+            <p>Funções são blocos de construção fundamentais no JavaScript. Uma função é um procedimento que executa uma tarefa ou calcula um valor.</p>
+            <p>Para usar uma função, ela deve ser definida em algum lugar do escopo de onde você deseja chamá-la.</p>
+            <code>function saudar(nome) { return "Olá, " + nome; }</code>
+        </section>
+
+        <section class="main-section" id="Estruturas_Condicionais">
+            <header>Estruturas Condicionais</header>
+            <p>As estruturas condicionais controlam o fluxo de execução do código baseando-se em expressões booleanas (verdadeiro ou falso).</p>
+            <p>A estrutura mais comum é o bloco if-else, que executa um trecho de código caso a condição testada seja verdadeira.</p>
+            <ul>
+                <li>O bloco <strong>if</strong> testa uma condição inicial.</li>
+                <li>O bloco <strong>else if</strong> testa condições adicionais caso a primeira falhe.</li>
+            </ul>
+            <code>if (idade >= 18) { console.log("Maior de idade"); }</code>
+        </section>
+
+        <section class="main-section" id="Escopo_de_Codigo">
+            <header>Escopo de Codigo</header>
+            <p>O escopo determina a acessibilidade e visibilidade de variáveis, funções e objetos em diferentes partes do seu código.</p>
+            <p>Compreender o comportamento do escopo de bloco e de função é vital para evitar bugs de vazamento de memória e variáveis indefinidas.</p>
+            <code>{ let bloco = "visível apenas aqui dentro"; }</code>
+        </section>
+
+    </main>
+
+</body>
 </html>
